@@ -1,0 +1,5 @@
+# Carpetas de compilación y del IDE (no se entregan en el ZIP)
+target/
+out/
+.idea/
+*.iml
